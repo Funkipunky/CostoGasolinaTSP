@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CostoGasolina</string>
+    <string name="calcular_monto">Calcular monto a pagar por gasolina</string>
+    <string name="gasolina_litro">Gasolina por Litro</string>
+    <string name="litros">Litros</string>
+    <string name="propina">Propina</string>
+    <string name="ingresa_gasolina">Ingresa precio por litro de Gasolina</string>
+    <string name="monto_total">Monto Total: %s</string>
+    <string name="incluir_propina">¿Desea agregar propina?</string>
+</resources>
